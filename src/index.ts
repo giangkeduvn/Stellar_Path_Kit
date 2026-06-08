@@ -7,7 +7,7 @@ export interface ServiceConfig {
 export function createConfig(overrides: Partial<ServiceConfig> = {}): ServiceConfig {
   return {
     name: overrides.name ?? 'Stellar_Path_Kit',
-    maxRetries: overrides.maxRetries ?? 4,
-    revision: overrides.revision ?? 22,
+    maxRetries: overrides.maxRetries ?? 5,
+    revision: overrides.revision ?? 23,
   };
 }

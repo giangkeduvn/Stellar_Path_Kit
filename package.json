@@ -1,6 +1,6 @@
 {
   "name": "stellar-path-kit",
-  "version": "0.2.2",
+  "version": "0.3.3",
   "type": "module",
   "description": "Stellar Horizon path-payment estimator and orderbook liquidity helper",
   "scripts": {
